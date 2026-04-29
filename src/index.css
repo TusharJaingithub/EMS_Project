@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1e40af;
+
+  --bg1: #e4f0ff;
+  --bg2: #cde8ff;
+
+  --text: #0f172a;
+  --muted: #475569;
+
+  --card: #ffffff;
+  --border: rgba(0, 0, 0, 0.08);
+
+  --shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  --radius: 14px;
+}
+
+.page-bg {
+  background: linear-gradient(to right, var(--bg1), var(--bg2));
+  min-height: 100vh;
+  padding-top: 90px; /* navbar fixed hai */
+  padding-bottom: 60px; /* footer space */
+}
+
+.card-box {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  padding: 28px;
+}
+
+.btn-theme {
+  background: linear-gradient(to right, var(--primary), #00c6ff);
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.btn-theme:hover {
+  background: linear-gradient(to right, var(--primary-dark), #0093d3);
+  transform: scale(1.03);
+}
+
+.input-theme {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.input-theme:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.3);
+}

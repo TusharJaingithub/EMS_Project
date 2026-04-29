@@ -1,0 +1,97 @@
+.showEmp-page {
+  background: linear-gradient(to right, var(--bg1), var(--bg2));
+  min-height: 75vh;
+  padding: 90px 20px 40px; /* navbar space + footer space */
+  font-family: "Segoe UI", sans-serif;
+}
+
+.page-title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Wrapper */
+.table-wrapper {
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+  overflow-x: auto;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  background: white;
+}
+
+/* Table */
+.emp-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1000px;
+}
+
+.emp-table thead {
+  background: var(--primary);
+  color: white;
+}
+
+.emp-table th,
+.emp-table td {
+  padding: 14px 14px;
+  text-align: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  font-size: 0.95rem;
+}
+
+.emp-table tbody tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.emp-table tbody tr:hover {
+  background: rgba(37, 99, 235, 0.08);
+  transition: 0.2s ease;
+}
+
+/* Action buttons */
+.action-btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-edit,
+.btn-delete {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-edit {
+  background: linear-gradient(to right, #0ea5e9, #2563eb);
+  color: white;
+}
+
+.btn-edit:hover {
+  transform: scale(1.05);
+}
+
+.btn-delete {
+  background: linear-gradient(to right, #ef4444, #dc2626);
+  color: white;
+}
+
+.btn-delete:hover {
+  transform: scale(1.05);
+}
+
+.no-data {
+  padding: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: gray;
+}
